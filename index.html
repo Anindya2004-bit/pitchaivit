@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>PitchCraft AI — Offline Pitch Builder</title>
+
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="PitchCraft AI home">
+      <span class="brand-mark">✦</span>
+      <span><strong>PitchCraft <em>AI</em></strong><small>IDEA IN. IMPACT OUT.</small></span>
+    </a>
+    <div class="offline"><span></span> 100% local · No API required</div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT GREAT PROJECT STARTS HERE</div>
+      <h1>Make your idea<br/><span>impossible to ignore.</span></h1>
+      <p>Turn a rough thought into a confident, judge-ready pitch — in seconds.</p>
+    </section>
+
+    <section class="workspace">
+      <aside class="input-panel panel">
+        <div class="section-heading">
+          <div><span class="step">01</span><h2>Shape your idea</h2></div>
+          <span class="local-tag">LOCAL ENGINE</span>
+        </div>
+        <label for="idea">Your project idea</label>
+        <textarea id="idea" rows="5" placeholder="e.g., A simple web tool that helps students turn messy notes into a clear study plan and revision checklist..."></textarea>
+        <div class="field-row">
+          <div class="field">
+            <label for="audience">Who are you pitching to?</label>
+            <select id="audience">
+              <option>College Hackathon Judge</option>
+              <option>Internship Interviewer</option>
+              <option>Startup / Project Mentor</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="tone">Tone / focus</label>
+            <select id="tone">
+              <option>Clear &amp; Practical</option>
+              <option>Impact-Focused</option>
+              <option>Technical &amp; Structured</option>
+            </select>
+          </div>
+        </div>
+        <div class="sample-head"><span>NEED A STARTING POINT?</span><span>3 QUICK IDEAS</span></div>
+        <div class="samples">
+          <button class="sample" data-sample="A smart campus notice summarizer that collects college announcements and turns long updates into short, searchable summaries with important dates and action items."> <span>01</span> Smart Campus Notice Summarizer <b>↗</b></button>
+          <button class="sample" data-sample="An AI lab report and viva prep helper that organizes experiment observations, helps students structure reports, and creates practice viva questions from each lab topic."><span>02</span> AI Lab Report &amp; Viva Prep Helper <b>↗</b></button>
+          <button class="sample" data-sample="A local bus crowd tracker for students that lets commuters report how crowded a bus is and view live community updates before choosing a route or departure time."><span>03</span> Local Bus Crowd Tracker for Students <b>↗</b></button>
+        </div>
+        <div class="actions">
+          <button id="generate" class="primary"><span>✦</span> Generate Pitch Kit <span class="arrow">→</span></button>
+          <button id="clear" class="secondary">Clear</button>
+        </div>
+        <p class="privacy-note"><span>⌁</span> Your idea stays in this browser. Nothing is uploaded.</p>
+      </aside>
+
+      <section class="results" aria-live="polite">
+        <div class="results-top"><div><span class="step">02</span><h2>Your pitch kit</h2></div><span class="ready" id="status"><i></i> READY WHEN YOU ARE</span></div>
+        <div id="empty" class="empty-state panel">
+          <div class="empty-icon">✧</div>
+          <h3>Your next pitch is one click away.</h3>
+          <p>Add a project idea or choose a sample to build your presentation kit.</p>
+          <div class="empty-foot"><span>01 / IDEA</span><span>02 / PITCH</span><span>03 / PRESENT</span></div>
+        </div>
+        <div id="dashboard" class="dashboard hidden">
+          <div class="title-banner">
+            <div class="banner-label">YOUR PROJECT CONCEPT <span>✦ GENERATED LOCALLY</span></div>
+            <h2 id="project-title">Project title</h2>
+            <p id="tagline">Tagline goes here</p>
+          </div>
+          <article class="pitch-card panel">
+            <div class="card-head"><div><span class="mini-label">SAY IT WITH CONFIDENCE</span><h3>30-Second Spoken Pitch</h3></div><button id="copy" class="copy-btn">▢ <span>Copy pitch</span></button></div>
+            <p id="pitch"></p>
+            <div class="duration">◷ &nbsp; APPROX. 30 SECONDS</div>
+          </article>
+          <div class="three-cards">
+            <article class="info-card problem"><div class="info-icon">◎</div><span>01 / THE GAP</span><h3>Problem</h3><p id="problem"></p></article>
+            <article class="info-card solution"><div class="info-icon">✳</div><span>02 / THE IDEA</span><h3>Solution</h3><p id="solution"></p></article>
+            <article class="info-card significance"><div class="info-icon">↗</div><span>03 / THE IMPACT</span><h3>Significance</h3><p id="significance"></p></article>
+          </div>
+          <article class="slides panel">
+            <div class="card-head"><div><span class="mini-label">KEEP THE STORY MOVING</span><h3>4-Slide Presentation Structure</h3></div><span class="slide-count">04 SLIDES</span></div>
+            <div id="slide-list" class="slide-list"></div>
+          </article>
+          <article class="questions panel">
+            <div class="card-head"><div><span class="mini-label">BE READY FOR THE ROOM</span><h3>Evaluator Q&amp;A</h3></div><span class="qa-count">03 QUESTIONS</span></div>
+            <div id="qa-list" class="qa-list"></div>
+          </article>
+          <div class="footnote"><span>✦</span> Built with deterministic, browser-based logic. Refine the wording to match what you can demonstrate.</div>
+        </div>
+      </section>
+    </section>
+    <footer> PITCHCRAFT AI <span>·</span> BUILT FOR BOLD STUDENT IDEAS <span>·</span> WORKS OFFLINE</footer>
+  </main>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
